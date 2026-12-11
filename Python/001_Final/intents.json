@@ -1,3 +1,39 @@
 {
-    
+"intents": [
+         {  
+              "tag": "greeting",
+              "patterns": ["hi", "hello", "Whats up", "greetings"] ,    
+              "responses": ["Hey! What kinds of shoes you looking?", "Yo, what shoes you feeling?", "Hello, ask me anything about shoes", "Hahaha, welcome, what are you looking for today"]
+         },
+         {
+              "tag": "Goodbye",
+              "patterns": ["Cya", "later", "Peace out", "Take it easy"],
+              "responses": ["Hey, come back anytime", "Alright, if you have any questions hit me up!", " Make sure to come back if you ever think about getting shoes!", "I'm always open for questions" ]
+            
+            
+            },
+            {
+                "tag": "Thanks",
+                "patterns": ["Thank you", "I apprecicate it!", "Wow, Thank you so much!", "Thanks for your help"],
+                "responses": ["No problem!", "Your welcome", "Hey, anytime!", "Of course "]
+
+
+            },
+            {
+                "tag": "Hiking shoes",
+                "patterns": ["Give me some good hiking shoes", "So I'm looking for sneakers I could wear for hikes", "What a good shoe for going in nature", "So, what shoes do you recommed for being comfortable and cheap"],
+                "responses":["I got you bro, The ozark trails men shoes are definitiey the fit for you", "no worries bro, the birch hiking shoes are the perfect fit", "The timberland hiking shoes are the fit for you bro", "I recommed the denail shoes, comfortable, and cheap"],
+
+            },
+            {
+                "tag": "Sneakers",
+                "patterns": [""]
+            }
+     ]      
+
+            
+        
+            
+     
+     
 }
